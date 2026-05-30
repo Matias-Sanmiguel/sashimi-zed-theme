@@ -1,0 +1,9 @@
+id = "sashimi-theme"
+name = "Sashimi"
+version = "0.1.0"
+description = "Sashimi nigiri color palette — light and dark variants"
+authors = ["cauchothegaucho"]
+repository = "https://github.com/cauchothegaucho/sashimi-zed-theme"
+
+[themes]
+themes = ["themes/sashimi.json"]
